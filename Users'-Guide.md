@@ -122,3 +122,27 @@ Before closing ez-nn to prevent ram leakage, you should close TensorBoard (unles
 If the button to close TensorBoard does nothing when pressed, close ez-nn and search for "tensorboard" in your process explorer of choice and kill the process.
 
 You might be able to find out more information in the log as to why it was unsuccessful in closing TensorBoard.
+
+If things go wrong, you should first open the log and see if you can decipher the errors.
+
+## Troubleshooting: Common Problems and Solutions
+
+### Permission Related:
+
+#### During Installation:
+
+* You may need to switch to root to install by npm and yarn. This is not typical for installations and is currently being investigated.
+
+#### During Usage:
+
+* You might have selected folders or files that are already currently in use. Restarting the computer or selecting different folders may fix this problem.
+
+### Invalid Directory:
+
+#### During Usage:
+
+* Check to make sure your directories do not include any spaces or odd symbols. If you are using letters, dashes, and underscores this is not the problem.
+
+### Other:
+
+* If the solutions above do not work or you are facing a different problem, file an issue report [here](https://github.com/Matrix-Guy/ez-nn/issues)
